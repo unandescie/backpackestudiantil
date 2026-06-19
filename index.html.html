@@ -1,0 +1,2179 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mochila Digital Unandes – Colección de herramientas digitales gratuitas y freemium para estudiantes de la Universidad de Los Andes, Bolivia." />
+  <meta name="keywords" content="herramientas digitales, Universidad de Los Andes, Bolivia, recursos educativos, IA, aprendizaje, investigación" />
+  <meta name="author" content="Universidad de Los Andes – Bolivia" />
+  <title>Mochila Digital Unandes | Universidad de Los Andes – Bolivia</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="data:image/png;base64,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" />
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <style>
+    /* ============================================================
+       DESIGN TOKENS
+    ============================================================ */
+    :root {
+      --color-primary:       #1A2744;
+      --color-primary-light: #253460;
+      --color-teal:          #00C9A7;
+      --color-teal-dark:     #00A88C;
+      --color-amber:         #F4A118;
+      --color-amber-dark:    #D4880E;
+      --color-violet:        #7C3AED;
+
+      /* Light theme */
+      --bg-page:       #F0F4F9;
+      --bg-card:       #FFFFFF;
+      --bg-section:    #E8EDF5;
+      --bg-header:     rgba(26,39,68,0.97);
+      --text-primary:  #1A2744;
+      --text-secondary:#4B5A7A;
+      --text-muted:    #7A8BA8;
+      --border-color:  #D8E2EF;
+      --shadow-sm:     0 2px 8px rgba(26,39,68,.08);
+      --shadow-md:     0 6px 24px rgba(26,39,68,.12);
+      --shadow-lg:     0 16px 48px rgba(26,39,68,.16);
+
+      /* Typography */
+      --font-display: 'Plus Jakarta Sans', sans-serif;
+      --font-body:    'Inter', sans-serif;
+      --radius-sm:    8px;
+      --radius-md:    14px;
+      --radius-lg:    22px;
+      --radius-xl:    32px;
+
+      /* Transitions */
+      --transition: 0.22s cubic-bezier(.4,0,.2,1);
+    }
+
+    [data-theme="dark"] {
+      --bg-page:       #0D1625;
+      --bg-card:       #162035;
+      --bg-section:    #111E30;
+      --bg-header:     rgba(13,22,37,0.97);
+      --text-primary:  #E8EDF5;
+      --text-secondary:#A8BAD4;
+      --text-muted:    #6A80A0;
+      --border-color:  #243050;
+      --shadow-sm:     0 2px 8px rgba(0,0,0,.3);
+      --shadow-md:     0 6px 24px rgba(0,0,0,.4);
+      --shadow-lg:     0 16px 48px rgba(0,0,0,.5);
+    }
+
+    /* ============================================================
+       RESET & BASE
+    ============================================================ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font-body);
+      background: var(--bg-page);
+      color: var(--text-primary);
+      line-height: 1.6;
+      transition: background var(--transition), color var(--transition);
+      overflow-x: hidden;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button { cursor: pointer; border: none; background: none; font-family: inherit; }
+    img { max-width: 100%; }
+
+    /* Focus visibility for accessibility */
+    :focus-visible {
+      outline: 3px solid var(--color-teal);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+
+    /* Reduced motion */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+    }
+
+    /* ============================================================
+       TYPOGRAPHY SCALE
+    ============================================================ */
+    .t-hero    { font-family: var(--font-display); font-size: clamp(2.2rem, 5vw, 4rem); font-weight: 800; line-height: 1.1; letter-spacing: -0.02em; }
+    .t-h2      { font-family: var(--font-display); font-size: clamp(1.5rem, 3vw, 2.25rem); font-weight: 700; line-height: 1.2; }
+    .t-h3      { font-family: var(--font-display); font-size: 1.15rem; font-weight: 700; }
+    .t-body    { font-size: 0.95rem; line-height: 1.7; }
+    .t-small   { font-size: 0.8rem; }
+    .t-caption { font-size: 0.72rem; text-transform: uppercase; letter-spacing: .08em; font-weight: 600; }
+
+    /* ============================================================
+       LAYOUT UTILITIES
+    ============================================================ */
+    .container { max-width: 1280px; margin: 0 auto; padding: 0 1.5rem; }
+    .grid { display: grid; gap: 1.25rem; }
+    .flex { display: flex; }
+    .flex-center { display: flex; align-items: center; justify-content: center; }
+    .gap-1 { gap: 0.5rem; }
+    .gap-2 { gap: 1rem; }
+    .text-center { text-align: center; }
+
+    /* ============================================================
+       SKIP LINK (accessibility)
+    ============================================================ */
+    .skip-link {
+      position: absolute; top: -100px; left: 1rem; z-index: 9999;
+      background: var(--color-teal); color: #fff; padding: .5rem 1rem;
+      border-radius: var(--radius-sm); font-weight: 600;
+      transition: top .2s;
+    }
+    .skip-link:focus { top: 1rem; }
+
+    /* ============================================================
+       HEADER / NAVBAR
+    ============================================================ */
+    .header {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      background: var(--bg-header);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(255,255,255,.07);
+      height: 68px;
+      display: flex; align-items: center;
+    }
+
+    .header-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      width: 100%;
+    }
+
+    .logo-wrap {
+      display: flex; align-items: center; gap: .75rem;
+    }
+
+    .logo-icon {
+      width: 42px; height: 42px;
+      background: #FFFFFF;
+      border-radius: var(--radius-sm);
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+      padding: 4px;
+      box-shadow: 0 2px 8px rgba(0,0,0,.15);
+    }
+    .logo-icon img {
+      width: 100%; height: 100%; object-fit: contain;
+      display: block;
+    }
+
+    .logo-text {
+      font-family: var(--font-display); font-weight: 800;
+      font-size: 1rem; color: #fff; line-height: 1.2;
+    }
+    .logo-sub { font-size: .72rem; font-weight: 400; color: rgba(255,255,255,.6); letter-spacing: .04em; }
+
+    .nav-actions { display: flex; align-items: center; gap: .75rem; }
+
+    .btn-campus {
+      display: flex; align-items: center; gap: .5rem;
+      background: linear-gradient(135deg, var(--color-teal), var(--color-teal-dark));
+      color: #fff; font-weight: 700; font-size: .82rem;
+      padding: .55rem 1.1rem; border-radius: 50px;
+      font-family: var(--font-display);
+      transition: transform var(--transition), box-shadow var(--transition);
+      white-space: nowrap;
+      box-shadow: 0 4px 16px rgba(0,201,167,.35);
+    }
+    .btn-campus:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,201,167,.5); }
+    .btn-campus i { font-size: .85rem; }
+
+    .btn-icon {
+      width: 38px; height: 38px; border-radius: 50%;
+      background: rgba(255,255,255,.1);
+      color: #fff; font-size: 1rem;
+      display: flex; align-items: center; justify-content: center;
+      transition: background var(--transition), transform var(--transition);
+    }
+    .btn-icon:hover { background: rgba(255,255,255,.2); transform: scale(1.08); }
+
+    /* Hamburger for mobile */
+    .nav-mobile-btn { display: none; }
+
+    /* ============================================================
+       HERO SECTION
+    ============================================================ */
+    .hero {
+      padding-top: 120px;
+      padding-bottom: 80px;
+      background: linear-gradient(160deg, var(--color-primary) 0%, var(--color-primary-light) 50%, #1E3A5F 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse 60% 50% at 80% 30%, rgba(0,201,167,.15) 0%, transparent 70%),
+        radial-gradient(ellipse 40% 40% at 20% 80%, rgba(244,161,24,.1) 0%, transparent 60%);
+      pointer-events: none;
+    }
+
+    /* Floating decorative dots */
+    .hero-dots {
+      position: absolute; inset: 0; pointer-events: none;
+      background-image: radial-gradient(circle, rgba(255,255,255,.06) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+
+    .hero-inner {
+      position: relative; z-index: 1;
+      display: grid; grid-template-columns: 1fr auto;
+      align-items: center; gap: 3rem;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex; align-items: center; gap: .5rem;
+      background: rgba(0,201,167,.15); border: 1px solid rgba(0,201,167,.3);
+      color: var(--color-teal); font-size: .78rem; font-weight: 700;
+      letter-spacing: .08em; text-transform: uppercase;
+      padding: .35rem .85rem; border-radius: 50px;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero-title {
+      color: #fff; margin-bottom: .75rem;
+    }
+    .hero-title span {
+      background: linear-gradient(135deg, var(--color-teal), var(--color-amber));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+
+    .hero-desc {
+      color: rgba(255,255,255,.75); font-size: 1.05rem;
+      max-width: 560px; margin-bottom: 2rem; line-height: 1.75;
+    }
+
+    /* Search bar */
+    .search-wrap {
+      position: relative; max-width: 540px; margin-bottom: 1.5rem;
+    }
+    .search-icon-pos {
+      position: absolute; left: 1.1rem; top: 50%; transform: translateY(-50%);
+      color: rgba(255,255,255,.5); font-size: 1rem; z-index: 1;
+    }
+    .search-input {
+      width: 100%;
+      background: rgba(255,255,255,.1);
+      border: 1.5px solid rgba(255,255,255,.2);
+      border-radius: 50px;
+      color: #fff;
+      font-size: .95rem; font-family: var(--font-body);
+      padding: .85rem 1.25rem .85rem 3rem;
+      outline: none;
+      transition: border-color var(--transition), background var(--transition), box-shadow var(--transition);
+    }
+    .search-input::placeholder { color: rgba(255,255,255,.45); }
+    .search-input:focus {
+      border-color: var(--color-teal);
+      background: rgba(255,255,255,.15);
+      box-shadow: 0 0 0 4px rgba(0,201,167,.2);
+    }
+    .search-clear {
+      position: absolute; right: 1rem; top: 50%; transform: translateY(-50%);
+      color: rgba(255,255,255,.5); font-size: .85rem;
+      display: none;
+    }
+    .search-clear.visible { display: block; }
+
+    /* Hero stats */
+    .hero-stats {
+      display: flex; gap: 2rem; flex-wrap: wrap;
+    }
+    .stat { color: rgba(255,255,255,.8); }
+    .stat-num {
+      font-family: var(--font-display); font-size: 1.6rem; font-weight: 800; color: #fff;
+      display: block; line-height: 1;
+    }
+    .stat-label { font-size: .78rem; color: rgba(255,255,255,.55); }
+
+    /* Hero visual */
+    .hero-visual {
+      width: 240px; flex-shrink: 0;
+    }
+    .backpack-graphic {
+      width: 200px; height: 200px; margin: 0 auto;
+      background: rgba(255,255,255,.06);
+      border: 1.5px solid rgba(255,255,255,.12);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 5rem;
+      position: relative;
+      animation: float 6s ease-in-out infinite;
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50%       { transform: translateY(-12px); }
+    }
+    .backpack-logo {
+      width: 110px; height: 110px;
+      background: #FFFFFF;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      padding: 14px;
+      box-shadow: 0 8px 24px rgba(0,0,0,.25);
+    }
+    .backpack-logo img {
+      width: 100%; height: 100%; object-fit: contain;
+      display: block;
+    }
+    .orbit-icon {
+      position: absolute; width: 44px; height: 44px;
+      background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.2);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.1rem;
+      animation: orbit 12s linear infinite;
+    }
+    .orbit-icon:nth-child(2) { animation-delay: -3s; }
+    .orbit-icon:nth-child(3) { animation-delay: -6s; }
+    .orbit-icon:nth-child(4) { animation-delay: -9s; }
+
+    @keyframes orbit {
+      0%   { transform: rotate(0deg)   translateX(105px) rotate(0deg); }
+      100% { transform: rotate(360deg) translateX(105px) rotate(-360deg); }
+    }
+
+    /* ============================================================
+       CAMPUS VIRTUAL BANNER
+    ============================================================ */
+    .campus-banner {
+      background: linear-gradient(135deg, var(--color-primary), var(--color-primary-light));
+      border-top: 3px solid var(--color-teal);
+      padding: 1.5rem 0;
+    }
+
+    .campus-banner-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 1.5rem; flex-wrap: wrap;
+    }
+
+    .campus-badge {
+      display: flex; align-items: center; gap: 1rem;
+    }
+    .campus-badge-icon {
+      width: 48px; height: 48px; flex-shrink: 0;
+      background: linear-gradient(135deg, var(--color-teal), var(--color-teal-dark));
+      border-radius: var(--radius-sm);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.3rem; color: #fff;
+    }
+    .campus-title {
+      font-family: var(--font-display); font-weight: 800; color: #fff;
+      font-size: 1.05rem; margin-bottom: .15rem;
+    }
+    .campus-desc { color: rgba(255,255,255,.7); font-size: .82rem; max-width: 480px; }
+
+    .campus-items {
+      display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .35rem;
+    }
+    .campus-tag {
+      background: rgba(0,201,167,.15); border: 1px solid rgba(0,201,167,.3);
+      color: var(--color-teal); font-size: .72rem; font-weight: 700;
+      padding: .2rem .6rem; border-radius: 50px; letter-spacing: .04em;
+    }
+
+    .btn-campus-main {
+      display: flex; align-items: center; gap: .6rem;
+      background: linear-gradient(135deg, var(--color-teal), var(--color-teal-dark));
+      color: #fff; font-weight: 800; font-size: .9rem;
+      font-family: var(--font-display);
+      padding: .8rem 1.6rem; border-radius: 50px;
+      transition: transform var(--transition), box-shadow var(--transition);
+      box-shadow: 0 4px 20px rgba(0,201,167,.4);
+      white-space: nowrap; flex-shrink: 0;
+    }
+    .btn-campus-main:hover { transform: translateY(-2px); box-shadow: 0 8px 32px rgba(0,201,167,.55); }
+
+    /* ============================================================
+       CATEGORY FILTERS
+    ============================================================ */
+    .filters-section {
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border-color);
+      padding: 1rem 0;
+      position: sticky; top: 68px; z-index: 100;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .filters-scroll {
+      display: flex; gap: .5rem;
+      overflow-x: auto; padding-bottom: 4px;
+      scrollbar-width: none;
+    }
+    .filters-scroll::-webkit-scrollbar { display: none; }
+
+    .filter-btn {
+      display: flex; align-items: center; gap: .45rem;
+      background: var(--bg-section);
+      color: var(--text-secondary);
+      border: 1.5px solid var(--border-color);
+      border-radius: 50px;
+      padding: .45rem 1rem;
+      font-size: .82rem; font-weight: 600;
+      white-space: nowrap;
+      transition: all var(--transition);
+      font-family: var(--font-body);
+    }
+    .filter-btn:hover {
+      border-color: var(--color-teal);
+      color: var(--color-teal);
+      background: rgba(0,201,167,.06);
+    }
+    .filter-btn.active {
+      background: var(--color-primary);
+      color: #fff; border-color: var(--color-primary);
+    }
+    [data-theme="dark"] .filter-btn.active {
+      background: var(--color-teal);
+      border-color: var(--color-teal);
+      color: #0D1625;
+    }
+    .filter-btn .cat-icon { font-size: .95rem; }
+
+    /* ============================================================
+       TOOLS SECTION
+    ============================================================ */
+    .tools-section {
+      padding: 3.5rem 0 5rem;
+    }
+
+    .section-header {
+      margin-bottom: 2.5rem;
+    }
+
+    .section-eyebrow {
+      display: inline-flex; align-items: center; gap: .4rem;
+      color: var(--color-teal); font-size: .75rem; font-weight: 700;
+      letter-spacing: .1em; text-transform: uppercase;
+      margin-bottom: .5rem;
+    }
+
+    .section-divider {
+      width: 48px; height: 4px;
+      background: linear-gradient(90deg, var(--color-teal), var(--color-amber));
+      border-radius: 2px; margin-top: .75rem;
+    }
+
+    /* Category group */
+    .category-group {
+      margin-bottom: 4rem;
+      scroll-margin-top: 140px;
+    }
+    .category-group.hidden { display: none; }
+
+    .cat-header {
+      display: flex; align-items: center; gap: 1rem;
+      margin-bottom: 1.5rem; padding-bottom: 1rem;
+      border-bottom: 1.5px solid var(--border-color);
+    }
+
+    .cat-icon-wrap {
+      width: 48px; height: 48px; flex-shrink: 0;
+      border-radius: var(--radius-sm);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.3rem;
+    }
+
+    .cat-info { flex: 1; }
+    .cat-title {
+      font-family: var(--font-display); font-weight: 700; font-size: 1.15rem;
+      color: var(--text-primary); margin-bottom: .2rem;
+    }
+    .cat-desc { font-size: .85rem; color: var(--text-secondary); line-height: 1.5; }
+    .cat-count {
+      font-family: var(--font-display); font-size: .75rem; font-weight: 700;
+      color: var(--text-muted); background: var(--bg-section);
+      padding: .25rem .6rem; border-radius: 50px;
+      border: 1px solid var(--border-color);
+    }
+
+    /* Tools grid */
+    .tools-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 1.1rem;
+    }
+
+    /* Tool card */
+    .tool-card {
+      background: var(--bg-card);
+      border: 1.5px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 1.25rem;
+      display: flex; flex-direction: column; gap: .75rem;
+      transition: border-color var(--transition), transform var(--transition), box-shadow var(--transition);
+      position: relative; overflow: hidden;
+    }
+    .tool-card::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0; height: 3px;
+      background: linear-gradient(90deg, var(--color-teal), var(--color-amber));
+      opacity: 0; transition: opacity var(--transition);
+    }
+    .tool-card:hover {
+      border-color: var(--color-teal);
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+    .tool-card:hover::before { opacity: 1; }
+
+    .tool-card.hidden { display: none; }
+
+    .card-top {
+      display: flex; align-items: flex-start; justify-content: space-between; gap: .5rem;
+    }
+
+    .tool-logo {
+      width: 44px; height: 44px; border-radius: var(--radius-sm);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.4rem; flex-shrink: 0;
+      background: var(--bg-section);
+    }
+
+    .tool-badges { display: flex; flex-direction: column; align-items: flex-end; gap: .3rem; }
+
+    .badge {
+      font-size: .65rem; font-weight: 700; letter-spacing: .06em;
+      padding: .2rem .55rem; border-radius: 50px;
+      text-transform: uppercase;
+    }
+    .badge-free {
+      background: rgba(0,201,167,.12); color: var(--color-teal);
+      border: 1px solid rgba(0,201,167,.3);
+    }
+    .badge-freemium {
+      background: rgba(244,161,24,.12); color: var(--color-amber-dark);
+      border: 1px solid rgba(244,161,24,.3);
+    }
+
+    .tool-name {
+      font-family: var(--font-display); font-size: 1rem; font-weight: 700;
+      color: var(--text-primary);
+    }
+    .tool-desc {
+      font-size: .82rem; color: var(--text-secondary);
+      line-height: 1.55; flex: 1;
+    }
+
+    .tool-footer {
+      display: flex; align-items: center; justify-content: space-between;
+      padding-top: .5rem;
+      border-top: 1px solid var(--border-color);
+    }
+
+    .tool-cat-tag {
+      font-size: .68rem; color: var(--text-muted); font-weight: 500;
+    }
+
+    .btn-tool {
+      display: flex; align-items: center; gap: .4rem;
+      background: var(--color-primary);
+      color: #fff; font-size: .78rem; font-weight: 700;
+      padding: .4rem .85rem; border-radius: 50px;
+      font-family: var(--font-display);
+      transition: background var(--transition), transform var(--transition), box-shadow var(--transition);
+    }
+    .btn-tool:hover {
+      background: var(--color-teal-dark);
+      transform: translateY(-1px);
+      box-shadow: 0 4px 12px rgba(0,201,167,.3);
+    }
+    .btn-tool i { font-size: .7rem; }
+
+    /* No results message */
+    .no-results {
+      text-align: center; padding: 3rem 1rem;
+      color: var(--text-muted); display: none;
+    }
+    .no-results.visible { display: block; }
+    .no-results i { font-size: 3rem; margin-bottom: 1rem; opacity: .4; }
+
+    /* ============================================================
+       CATEGORY COLORS
+    ============================================================ */
+    .cat-color-1  { background: rgba(99,102,241,.12);  color: #6366F1; }
+    .cat-color-2  { background: rgba(14,165,233,.12);  color: #0EA5E9; }
+    .cat-color-3  { background: rgba(34,197,94,.12);   color: #22C55E; }
+    .cat-color-4  { background: rgba(249,115,22,.12);  color: #F97316; }
+    .cat-color-5  { background: rgba(168,85,247,.12);  color: #A855F7; }
+    .cat-color-6  { background: rgba(236,72,153,.12);  color: #EC4899; }
+    .cat-color-7  { background: rgba(20,184,166,.12);  color: #14B8A6; }
+    .cat-color-8  { background: rgba(234,179,8,.12);   color: #EAB308; }
+    .cat-color-9  { background: rgba(239,68,68,.12);   color: #EF4444; }
+    .cat-color-10 { background: rgba(0,201,167,.12);   color: #00C9A7; }
+
+    /* ============================================================
+       DECÁLOGO SECTION
+    ============================================================ */
+    .decalogo-section {
+      background: var(--bg-section);
+      padding: 5rem 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .decalogo-section::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: radial-gradient(ellipse 70% 60% at 50% 50%, rgba(0,201,167,.04) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .decalogo-header {
+      text-align: center; margin-bottom: 3rem;
+      position: relative; z-index: 1;
+    }
+
+    .decalogo-title-wrap {
+      display: flex; align-items: center; justify-content: center;
+      gap: 1rem; margin-bottom: .75rem;
+    }
+
+    .decalogo-icon {
+      width: 56px; height: 56px;
+      background: linear-gradient(135deg, var(--color-primary), var(--color-primary-light));
+      border-radius: var(--radius-md);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.5rem; color: var(--color-teal);
+    }
+
+    .decalogo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1.1rem;
+      position: relative; z-index: 1;
+      margin-bottom: 2.5rem;
+    }
+
+    .principio-card {
+      background: var(--bg-card);
+      border: 1.5px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 1.5rem;
+      display: flex; gap: 1rem; align-items: flex-start;
+      transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+      cursor: default;
+    }
+    .principio-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--color-teal);
+    }
+
+    .principio-num {
+      width: 36px; height: 36px; flex-shrink: 0;
+      background: linear-gradient(135deg, var(--color-primary), var(--color-primary-light));
+      color: var(--color-teal);
+      border-radius: var(--radius-sm);
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--font-display); font-size: .85rem; font-weight: 800;
+    }
+
+    .principio-content { flex: 1; }
+    .principio-title {
+      font-family: var(--font-display); font-size: .95rem; font-weight: 700;
+      color: var(--text-primary); margin-bottom: .35rem;
+    }
+    .principio-desc { font-size: .82rem; color: var(--text-secondary); line-height: 1.5; }
+
+    .principio-icon-sm {
+      font-size: 1.1rem; color: var(--color-teal);
+      margin-top: .1rem;
+    }
+
+    /* Final message */
+    .decalogo-message {
+      background: linear-gradient(135deg, var(--color-primary), var(--color-primary-light));
+      border-radius: var(--radius-lg);
+      padding: 2.5rem;
+      text-align: center;
+      position: relative; overflow: hidden;
+    }
+    .decalogo-message::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: radial-gradient(ellipse 60% 80% at 50% 100%, rgba(0,201,167,.15), transparent);
+    }
+    .decalogo-message-content { position: relative; z-index: 1; }
+    .decalogo-message-icon { font-size: 2.5rem; margin-bottom: 1rem; }
+    .decalogo-message h3 {
+      font-family: var(--font-display); font-size: 1.3rem; font-weight: 800;
+      color: #fff; margin-bottom: .75rem;
+    }
+    .decalogo-message p {
+      color: rgba(255,255,255,.8); font-size: .92rem; line-height: 1.7;
+      max-width: 680px; margin: 0 auto;
+    }
+    .decalogo-message-teal { color: var(--color-teal); font-weight: 700; }
+
+    /* ============================================================
+       FOOTER
+    ============================================================ */
+    .footer {
+      background: var(--color-primary);
+      color: rgba(255,255,255,.7);
+      padding: 3rem 0 1.5rem;
+    }
+
+    .footer-grid {
+      display: grid; grid-template-columns: 2fr 1fr 1fr;
+      gap: 3rem; margin-bottom: 2.5rem;
+    }
+
+    .footer-brand { }
+    .footer-logo-row {
+      display: flex; align-items: center; gap: .75rem; margin-bottom: 1rem;
+    }
+    .footer-logo-icon {
+      width: 40px; height: 40px;
+      background: #FFFFFF;
+      border-radius: var(--radius-sm);
+      display: flex; align-items: center; justify-content: center;
+      padding: 4px; flex-shrink: 0;
+    }
+    .footer-logo-icon img {
+      width: 100%; height: 100%; object-fit: contain;
+      display: block;
+    }
+    .footer-brand-name {
+      font-family: var(--font-display); font-weight: 800; color: #fff; font-size: .95rem;
+    }
+    .footer-brand-desc { font-size: .83rem; line-height: 1.7; max-width: 320px; }
+
+    .footer-col h4 {
+      font-family: var(--font-display); font-weight: 700; color: #fff;
+      font-size: .9rem; margin-bottom: 1rem;
+    }
+    .footer-links { list-style: none; }
+    .footer-links li { margin-bottom: .5rem; }
+    .footer-links a {
+      font-size: .83rem; color: rgba(255,255,255,.6);
+      transition: color var(--transition);
+    }
+    .footer-links a:hover { color: var(--color-teal); }
+
+    .footer-tagline {
+      text-align: center;
+      padding: 2rem 0 2.25rem;
+      margin-bottom: 2rem;
+      border-top: 1px solid rgba(255,255,255,.1);
+      border-bottom: 1px solid rgba(255,255,255,.1);
+    }
+    .footer-tagline p {
+      font-family: var(--font-display);
+      font-style: italic;
+      font-weight: 500;
+      font-size: clamp(1.1rem, 2vw, 1.4rem);
+      color: #fff;
+      letter-spacing: .01em;
+    }
+    .footer-tagline p span {
+      color: var(--color-teal);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,.1);
+      padding-top: 1.5rem;
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 1rem;
+    }
+    .footer-bottom p { font-size: .78rem; }
+    .footer-teal { color: var(--color-teal); font-weight: 600; }
+    .footer-website {
+      width: 100%;
+      text-align: center;
+      padding-top: 1.25rem;
+      margin-top: .5rem;
+      border-top: 1px solid rgba(255,255,255,.07);
+    }
+    .footer-website a {
+      display: inline-flex; align-items: center; gap: .5rem;
+      color: var(--color-teal); font-weight: 700; font-size: .88rem;
+      font-family: var(--font-display);
+      transition: opacity var(--transition);
+    }
+    .footer-website a:hover { opacity: .8; }
+
+    /* ============================================================
+       BACK TO TOP
+    ============================================================ */
+    .back-top {
+      position: fixed; bottom: 2rem; right: 2rem; z-index: 500;
+      width: 44px; height: 44px;
+      background: var(--color-primary);
+      color: #fff; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1rem;
+      box-shadow: var(--shadow-md);
+      transition: transform var(--transition), opacity var(--transition), background var(--transition);
+      opacity: 0; pointer-events: none;
+    }
+    .back-top.visible { opacity: 1; pointer-events: auto; }
+    .back-top:hover { transform: translateY(-3px); background: var(--color-teal); }
+
+    /* ============================================================
+       MOBILE NAV DRAWER
+    ============================================================ */
+    .mobile-nav {
+      position: fixed; inset: 0; z-index: 2000;
+      pointer-events: none;
+    }
+    .mobile-nav-overlay {
+      position: absolute; inset: 0;
+      background: rgba(0,0,0,.6);
+      opacity: 0; transition: opacity .3s;
+    }
+    .mobile-nav-drawer {
+      position: absolute; top: 0; right: 0; bottom: 0; width: 280px;
+      background: var(--bg-card);
+      transform: translateX(100%);
+      transition: transform .3s cubic-bezier(.4,0,.2,1);
+      padding: 1.5rem;
+      overflow-y: auto;
+    }
+    .mobile-nav.open { pointer-events: auto; }
+    .mobile-nav.open .mobile-nav-overlay { opacity: 1; }
+    .mobile-nav.open .mobile-nav-drawer { transform: translateX(0); }
+
+    .mobile-nav-header {
+      display: flex; align-items: center; justify-content: space-between;
+      margin-bottom: 1.5rem; padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border-color);
+    }
+    .mobile-nav-title {
+      font-family: var(--font-display); font-weight: 800; color: var(--text-primary);
+    }
+    .mobile-nav-items { list-style: none; }
+    .mobile-nav-items li { margin-bottom: .25rem; }
+    .mobile-nav-items a {
+      display: flex; align-items: center; gap: .75rem;
+      padding: .65rem .75rem; border-radius: var(--radius-sm);
+      font-size: .9rem; color: var(--text-secondary);
+      font-weight: 500;
+      transition: background var(--transition), color var(--transition);
+    }
+    .mobile-nav-items a:hover {
+      background: var(--bg-section); color: var(--text-primary);
+    }
+    .mobile-nav-campus {
+      margin-top: 1.5rem; padding-top: 1.5rem;
+      border-top: 1px solid var(--border-color);
+    }
+
+    /* ============================================================
+       RESPONSIVE
+    ============================================================ */
+    @media (max-width: 1024px) {
+      .hero-visual { display: none; }
+      .hero-inner { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 768px) {
+      .nav-mobile-btn { display: flex; }
+      .btn-campus { display: none; }
+      .hero { padding-top: 100px; padding-bottom: 60px; }
+      .hero-stats { gap: 1.25rem; }
+      .campus-banner-inner { flex-direction: column; align-items: flex-start; }
+      .tools-grid { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+      .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
+      .footer-bottom { flex-direction: column; text-align: center; }
+      .decalogo-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 480px) {
+      .tools-grid { grid-template-columns: 1fr; }
+      .search-wrap { max-width: 100%; }
+      .hero-stats { flex-direction: column; gap: .75rem; }
+    }
+
+    /* ============================================================
+       LOADING ANIMATION
+    ============================================================ */
+    .card-animate {
+      animation: cardIn .4s cubic-bezier(.4,0,.2,1) both;
+    }
+    @keyframes cardIn {
+      from { opacity: 0; transform: translateY(16px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Stagger delay for visible cards */
+    .tool-card:nth-child(1)  { animation-delay: .03s; }
+    .tool-card:nth-child(2)  { animation-delay: .06s; }
+    .tool-card:nth-child(3)  { animation-delay: .09s; }
+    .tool-card:nth-child(4)  { animation-delay: .12s; }
+    .tool-card:nth-child(5)  { animation-delay: .15s; }
+    .tool-card:nth-child(6)  { animation-delay: .18s; }
+    .tool-card:nth-child(7)  { animation-delay: .21s; }
+
+    /* Pulse on Campus Virtual button */
+    @keyframes pulse-ring {
+      0%   { box-shadow: 0 0 0 0 rgba(0,201,167,.5); }
+      70%  { box-shadow: 0 0 0 10px rgba(0,201,167,0); }
+      100% { box-shadow: 0 0 0 0 rgba(0,201,167,0); }
+    }
+    .btn-campus-main {
+      animation: pulse-ring 2.5s infinite;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Skip link -->
+<a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+<!-- ============================================================
+     HEADER
+============================================================ -->
+<header class="header" role="banner">
+  <div class="container header-inner">
+    <!-- Logo -->
+    <a href="#" class="logo-wrap" aria-label="Mochila Digital Unandes – Inicio">
+      <div class="logo-icon">
+        <img src="data:image/png;base64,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" alt="Logo Universidad de Los Andes" />
+      </div>
+      <div>
+        <div class="logo-text">Mochila Digital</div>
+        <div class="logo-sub">Universidad de Los Andes · Bolivia</div>
+      </div>
+    </a>
+
+    <!-- Actions -->
+    <nav class="nav-actions" aria-label="Acciones principales">
+      <a href="https://campusvirtuallpz.udelosandes.com/" target="_blank" rel="noopener" class="btn-campus" aria-label="Ingresar al Campus Virtual Unandes">
+        <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+        Campus Virtual
+      </a>
+      <button class="btn-icon" id="themeToggle" aria-label="Cambiar tema claro/oscuro" title="Modo oscuro">
+        <i class="fa-solid fa-moon" aria-hidden="true"></i>
+      </button>
+      <button class="btn-icon nav-mobile-btn" id="mobileMenuBtn" aria-label="Abrir menú" aria-expanded="false">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<!-- Mobile Nav Drawer -->
+<div class="mobile-nav" id="mobileNav" role="dialog" aria-modal="true" aria-label="Menú de navegación">
+  <div class="mobile-nav-overlay" id="mobileNavOverlay"></div>
+  <div class="mobile-nav-drawer">
+    <div class="mobile-nav-header">
+      <span class="mobile-nav-title">Categorías</span>
+      <button class="btn-icon" id="mobileNavClose" aria-label="Cerrar menú" style="color:var(--text-primary);background:var(--bg-section);">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <ul class="mobile-nav-items" id="mobileNavItems">
+      <!-- Populated via JS -->
+    </ul>
+    <div class="mobile-nav-campus">
+      <a href="https://campusvirtuallpz.udelosandes.com/" target="_blank" rel="noopener" class="btn-campus-main" style="width:100%;justify-content:center;">
+        <i class="fa-solid fa-graduation-cap"></i>
+        Ingresar al Campus Virtual
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================
+     HERO
+============================================================ -->
+<section class="hero" aria-labelledby="hero-heading">
+  <div class="hero-dots" aria-hidden="true"></div>
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-eyebrow" aria-label="Gestión 2026">
+          <i class="fa-solid fa-star" aria-hidden="true"></i>
+          Gestión 2026 · Universidad de Los Andes
+        </div>
+        <h1 class="t-hero hero-title" id="hero-heading">
+          Tu <span>Mochila Digital</span><br>para la universidad
+        </h1>
+        <p class="hero-desc">
+          Herramientas digitales gratuitas y freemium, seleccionadas para potenciar tu aprendizaje autónomo, investigación académica y desarrollo profesional.
+        </p>
+
+        <!-- Search -->
+        <div class="search-wrap" role="search">
+          <label for="toolSearch" class="sr-only">Buscar herramientas digitales</label>
+          <i class="fa-solid fa-magnifying-glass search-icon-pos" aria-hidden="true"></i>
+          <input
+            type="search"
+            id="toolSearch"
+            class="search-input"
+            placeholder="Busca una herramienta… ej: Canva, Zotero, ChatGPT"
+            autocomplete="off"
+            aria-label="Buscar herramientas digitales"
+          />
+          <button class="search-clear" id="searchClear" aria-label="Limpiar búsqueda" title="Limpiar">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+
+        <!-- Stats -->
+        <div class="hero-stats" aria-label="Estadísticas de la colección">
+          <div class="stat">
+            <span class="stat-num" id="totalTools">50+</span>
+            <span class="stat-label">Herramientas</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">10</span>
+            <span class="stat-label">Categorías</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">100%</span>
+            <span class="stat-label">Gratuito o Freemium</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Visual decoration -->
+      <div class="hero-visual" aria-hidden="true">
+        <div class="backpack-graphic">
+          <div class="backpack-logo">
+            <img src="data:image/png;base64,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" alt="" />
+          </div>
+          <div class="orbit-icon">🤖</div>
+          <div class="orbit-icon">📚</div>
+          <div class="orbit-icon">💻</div>
+          <div class="orbit-icon">🔬</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CAMPUS VIRTUAL BANNER
+============================================================ -->
+<section class="campus-banner" aria-labelledby="campus-title">
+  <div class="container campus-banner-inner">
+    <div class="campus-badge">
+      <div class="campus-badge-icon" aria-hidden="true">
+        <i class="fa-solid fa-school"></i>
+      </div>
+      <div>
+        <p class="campus-title" id="campus-title">📌 Campus Virtual Unandes — Canal Oficial de Entregas</p>
+        <p class="campus-desc">El Campus Virtual es el medio institucional para tareas, trabajos, proyectos y evaluaciones. Las herramientas de esta Mochila son recursos complementarios de apoyo.</p>
+        <div class="campus-items" aria-label="Actividades del campus virtual">
+          <span class="campus-tag">Tareas</span>
+          <span class="campus-tag">Trabajos</span>
+          <span class="campus-tag">Proyectos</span>
+          <span class="campus-tag">Evaluaciones</span>
+          <span class="campus-tag">Foros</span>
+          <span class="campus-tag">Evidencias</span>
+        </div>
+      </div>
+    </div>
+    <a href="https://campusvirtuallpz.udelosandes.com/" target="_blank" rel="noopener"
+       class="btn-campus-main"
+       aria-label="Ingresar al Campus Virtual Unandes (abre en nueva pestaña)">
+      <i class="fa-solid fa-arrow-right-to-bracket" aria-hidden="true"></i>
+      Ingresar al Campus Virtual
+    </a>
+  </div>
+</section>
+
+<!-- ============================================================
+     CATEGORY FILTERS
+============================================================ -->
+<div class="filters-section" role="navigation" aria-label="Filtrar por categoría">
+  <div class="container">
+    <div class="filters-scroll" id="filtersScroll" role="list">
+      <button class="filter-btn active" data-category="all" role="listitem" aria-pressed="true">
+        <span class="cat-icon" aria-hidden="true">🗂️</span> Todas
+      </button>
+      <button class="filter-btn" data-category="cat1" role="listitem" aria-pressed="false">
+        <span class="cat-icon" aria-hidden="true">📖</span> Estudio
+      </button>
+      <button class="filter-btn" data-category="cat2" role="listitem" aria-pressed="false">
+        <span class="cat-icon" aria-hidden="true">🔬</span> Investigación
+      </button>
+      <button class="filter-btn" data-category="cat3" role="listitem" aria-pressed="false">
+        <span class="cat-icon" aria-hidden="true">✍️</span> Redacción
+      </button>
+      <button class="filter-btn" data-category="cat4" role="listitem" aria-pressed="false">
+        <span class="cat-icon" aria-hidden="true">📎</span> Citación
+      </button>
+      <button class="filter-btn" data-category="cat5" role="listitem" aria-pressed="false">
+        <span class="cat-icon" aria-hidden="true">🤖</span> IA
+      </button>
+      <button class="filter-btn" data-category="cat6" role="listitem" aria-pressed="false">
+        <span class="cat-icon" aria-hidden="true">🎨</span> Diseño
+      </button>
+      <button class="filter-btn" data-category="cat7" role="listitem" aria-pressed="false">
+        <span class="cat-icon" aria-hidden="true">🤝</span> Colaboración
+      </button>
+      <button class="filter-btn" data-category="cat8" role="listitem" aria-pressed="false">
+        <span class="cat-icon" aria-hidden="true">💻</span> Código
+      </button>
+      <button class="filter-btn" data-category="cat9" role="listitem" aria-pressed="false">
+        <span class="cat-icon" aria-hidden="true">📅</span> Productividad
+      </button>
+      <button class="filter-btn" data-category="cat10" role="listitem" aria-pressed="false">
+        <span class="cat-icon" aria-hidden="true">🎬</span> Contenidos
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================
+     MAIN CONTENT
+============================================================ -->
+<main id="main-content">
+
+  <!-- ---- TOOLS SECTION ---- -->
+  <section class="tools-section" aria-label="Herramientas digitales organizadas por categoría">
+    <div class="container">
+
+      <!-- No results -->
+      <div class="no-results" id="noResults" role="alert" aria-live="polite">
+        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        <p class="t-h3">No encontramos herramientas con ese término</p>
+        <p class="t-body" style="color:var(--text-muted);margin-top:.5rem;">Intenta con otro nombre o explora las categorías</p>
+      </div>
+
+      <!-- ======================================================
+           CAT 1: ESTUDIO Y APRENDIZAJE
+      ====================================================== -->
+      <article class="category-group card-animate" id="cat1" aria-labelledby="cat1-title">
+        <div class="cat-header">
+          <div class="cat-icon-wrap cat-color-1" aria-hidden="true">📖</div>
+          <div class="cat-info">
+            <h2 class="cat-title" id="cat1-title">Estudio y Aprendizaje</h2>
+            <p class="cat-desc">Estas plataformas potencian la autonomía en el aprendizaje, permitiéndote estudiar a tu propio ritmo, consolidar conocimientos y desarrollar habilidades para el pensamiento crítico y la autorregulación académica.</p>
+          </div>
+          <span class="cat-count" aria-label="7 herramientas">7 herramientas</span>
+        </div>
+        <div class="tools-grid" role="list">
+
+          <article class="tool-card card-animate" data-category="cat1" data-name="chatgpt estudio aprendizaje ia" role="listitem" aria-label="ChatGPT – herramienta de IA">
+            <div class="card-top">
+              <div class="tool-logo" aria-hidden="true">🤖</div>
+              <div class="tool-badges"><span class="badge badge-freemium">Freemium</span></div>
+            </div>
+            <h3 class="tool-name">ChatGPT</h3>
+            <p class="tool-desc">Asistente de IA conversacional para explicar conceptos, resolver dudas, generar resúmenes y practicar con preguntas de estudio. Ideal para aprendizaje activo y autoevaluación.</p>
+            <div class="tool-footer">
+              <span class="tool-cat-tag">OpenAI</span>
+              <a href="https://chat.openai.com" target="_blank" rel="noopener" class="btn-tool" aria-label="Abrir ChatGPT en nueva pestaña">
+                Abrir <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat1" data-name="gemini google ia estudio" role="listitem">
+            <div class="card-top">
+              <div class="tool-logo" aria-hidden="true">✨</div>
+              <div class="tool-badges"><span class="badge badge-freemium">Freemium</span></div>
+            </div>
+            <h3 class="tool-name">Gemini</h3>
+            <p class="tool-desc">IA multimodal de Google que permite analizar textos, imágenes y documentos. Excelente para generar mapas conceptuales, esquemas de estudio y comparar fuentes académicas.</p>
+            <div class="tool-footer">
+              <span class="tool-cat-tag">Google</span>
+              <a href="https://gemini.google.com" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat1" data-name="notebooklm google notas ia audio" role="listitem">
+            <div class="card-top">
+              <div class="tool-logo" aria-hidden="true">📓</div>
+              <div class="tool-badges"><span class="badge badge-free">Gratuito</span></div>
+            </div>
+            <h3 class="tool-name">NotebookLM</h3>
+            <p class="tool-desc">Cuaderno inteligente de Google. Sube tus apuntes, artículos y libros: la IA genera resúmenes, responde preguntas y crea podcasts de estudio basados en tus materiales.</p>
+            <div class="tool-footer">
+              <span class="tool-cat-tag">Google</span>
+              <a href="https://notebooklm.google.com" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat1" data-name="khan academy cursos gratis matemáticas ciencias" role="listitem">
+            <div class="card-top">
+              <div class="tool-logo" aria-hidden="true">🎓</div>
+              <div class="tool-badges"><span class="badge badge-free">Gratuito</span></div>
+            </div>
+            <h3 class="tool-name">Khan Academy</h3>
+            <p class="tool-desc">Plataforma de educación gratuita con miles de lecciones en matemáticas, ciencias, economía y más. Su sistema de práctica adaptativa fortalece el aprendizaje mastery.</p>
+            <div class="tool-footer">
+              <span class="tool-cat-tag">Khan Academy</span>
+              <a href="https://es.khanacademy.org" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat1" data-name="coursera cursos certificados universidad" role="listitem">
+            <div class="card-top">
+              <div class="tool-logo" aria-hidden="true">🏆</div>
+              <div class="tool-badges"><span class="badge badge-freemium">Freemium</span></div>
+            </div>
+            <h3 class="tool-name">Coursera</h3>
+            <p class="tool-desc">Cursos y especializaciones de universidades de todo el mundo. Amplía tu formación con certificaciones reconocidas que complementan tu carrera universitaria.</p>
+            <div class="tool-footer">
+              <span class="tool-cat-tag">Coursera</span>
+              <a href="https://www.coursera.org" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat1" data-name="quizlet flashcards tarjetas estudio memorización" role="listitem">
+            <div class="card-top">
+              <div class="tool-logo" aria-hidden="true">🃏</div>
+              <div class="tool-badges"><span class="badge badge-freemium">Freemium</span></div>
+            </div>
+            <h3 class="tool-name">Quizlet</h3>
+            <p class="tool-desc">Crea flashcards digitales y practica con modos de estudio variados. Basado en repetición espaciada para maximizar la retención de conceptos y vocabulario académico.</p>
+            <div class="tool-footer">
+              <span class="tool-cat-tag">Quizlet</span>
+              <a href="https://quizlet.com" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat1" data-name="anki flashcards repetición espaciada memoria" role="listitem">
+            <div class="card-top">
+              <div class="tool-logo" aria-hidden="true">🧠</div>
+              <div class="tool-badges"><span class="badge badge-free">Gratuito</span></div>
+            </div>
+            <h3 class="tool-name">Anki</h3>
+            <p class="tool-desc">Software de repetición espaciada con algoritmo científico. Aprendizaje basado en memoria activa, ampliamente utilizado en medicina, idiomas y materias complejas.</p>
+            <div class="tool-footer">
+              <span class="tool-cat-tag">Anki</span>
+              <a href="https://apps.ankiweb.net" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </article>
+
+        </div>
+      </article>
+
+      <!-- ======================================================
+           CAT 2: INVESTIGACIÓN ACADÉMICA
+      ====================================================== -->
+      <article class="category-group card-animate" id="cat2" aria-labelledby="cat2-title">
+        <div class="cat-header">
+          <div class="cat-icon-wrap cat-color-2" aria-hidden="true">🔬</div>
+          <div class="cat-info">
+            <h2 class="cat-title" id="cat2-title">Investigación Académica</h2>
+            <p class="cat-desc">Herramientas que te conectan con la literatura científica, facilitan la búsqueda de fuentes confiables y apoyan el pensamiento crítico y la construcción del conocimiento basado en evidencia.</p>
+          </div>
+          <span class="cat-count">7 herramientas</span>
+        </div>
+        <div class="tools-grid" role="list">
+
+          <article class="tool-card card-animate" data-category="cat2" data-name="google scholar académico artículos búsqueda científica">
+            <div class="card-top"><div class="tool-logo">📚</div><div class="tool-badges"><span class="badge badge-free">Gratuito</span></div></div>
+            <h3 class="tool-name">Google Scholar</h3>
+            <p class="tool-desc">Motor de búsqueda de literatura académica. Encuentra artículos, tesis, libros y citaciones de todas las disciplinas. Esencial para cualquier proceso de investigación.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">Google</span><a href="https://scholar.google.com" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat2" data-name="semantic scholar ia artículos investigación">
+            <div class="card-top"><div class="tool-logo">🔍</div><div class="tool-badges"><span class="badge badge-free">Gratuito</span></div></div>
+            <h3 class="tool-name">Semantic Scholar</h3>
+            <p class="tool-desc">Buscador académico impulsado por IA del Allen Institute. Resume automáticamente artículos científicos y muestra el impacto real de cada publicación en el campo.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">Allen Institute for AI</span><a href="https://www.semanticscholar.org" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat2" data-name="research rabbit mapa conexiones papers artículos">
+            <div class="card-top"><div class="tool-logo">🐇</div><div class="tool-badges"><span class="badge badge-free">Gratuito</span></div></div>
+            <h3 class="tool-name">Research Rabbit</h3>
+            <p class="tool-desc">Visualiza redes de conocimiento entre artículos científicos. Descubre conexiones entre investigaciones y construye el estado del arte de tu tema de investigación.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">Research Rabbit</span><a href="https://www.researchrabbit.ai" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat2" data-name="connected papers mapa visual bibliografía grafo">
+            <div class="card-top"><div class="tool-logo">🕸️</div><div class="tool-badges"><span class="badge badge-freemium">Freemium</span></div></div>
+            <h3 class="tool-name">Connected Papers</h3>
+            <p class="tool-desc">Genera un grafo visual de papers relacionados a partir de un artículo semilla. Ideal para mapear el estado del arte y encontrar trabajos influyentes en tu área.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">Connected Papers</span><a href="https://www.connectedpapers.com" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat2" data-name="consensus ia preguntas investigación evidencia">
+            <div class="card-top"><div class="tool-logo">🎯</div><div class="tool-badges"><span class="badge badge-freemium">Freemium</span></div></div>
+            <h3 class="tool-name">Consensus</h3>
+            <p class="tool-desc">Hace preguntas de investigación y obtiene respuestas basadas en evidencia científica. La IA sintetiza el consenso de la literatura académica sobre cualquier tema.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">Consensus</span><a href="https://consensus.app" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat2" data-name="elicit ia extracción datos revisión sistemática">
+            <div class="card-top"><div class="tool-logo">⚗️</div><div class="tool-badges"><span class="badge badge-freemium">Freemium</span></div></div>
+            <h3 class="tool-name">Elicit</h3>
+            <p class="tool-desc">Asistente de investigación con IA para revisiones sistemáticas. Extrae datos automáticamente de papers y resume hallazgos de múltiples estudios simultáneamente.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">Elicit</span><a href="https://elicit.com" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat2" data-name="tesauro unesco vocabularios términos controlados normalización">
+            <div class="card-top"><div class="tool-logo">🏛️</div><div class="tool-badges"><span class="badge badge-free">Gratuito</span></div></div>
+            <h3 class="tool-name">Tesauro de la UNESCO</h3>
+            <p class="tool-desc">Lista controlada y estructurada de términos en educación, cultura, ciencias y comunicación. Estandariza tu vocabulario académico y mejora la precisión de tus búsquedas e indexación temática.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">UNESCO</span><a href="https://vocabularies.unesco.org/unesco/es/" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+        </div>
+      </article>
+
+      <!-- ======================================================
+           CAT 3: REDACCIÓN ACADÉMICA
+      ====================================================== -->
+      <article class="category-group card-animate" id="cat3" aria-labelledby="cat3-title">
+        <div class="cat-header">
+          <div class="cat-icon-wrap cat-color-3" aria-hidden="true">✍️</div>
+          <div class="cat-info">
+            <h2 class="cat-title" id="cat3-title">Redacción Académica</h2>
+            <p class="cat-desc">Apoya la escritura clara, precisa y académicamente rigurosa. Estas herramientas ayudan a mejorar la gramática, el estilo y la estructura del texto, fortaleciendo las competencias comunicativas del estudiante universitario.</p>
+          </div>
+          <span class="cat-count">6 herramientas</span>
+        </div>
+        <div class="tools-grid" role="list">
+
+          <article class="tool-card card-animate" data-category="cat3" data-name="google docs documentos colaboración escritura">
+            <div class="card-top"><div class="tool-logo">📝</div><div class="tool-badges"><span class="badge badge-free">Gratuito</span></div></div>
+            <h3 class="tool-name">Google Docs</h3>
+            <p class="tool-desc">Procesador de textos colaborativo en la nube. Escribe, comenta y edita documentos académicos en tiempo real con compañeros, con historial de versiones incluido.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">Google</span><a href="https://docs.google.com" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat3" data-name="grammarly corrección gramática inglés escritura">
+            <div class="card-top"><div class="tool-logo">✅</div><div class="tool-badges"><span class="badge badge-freemium">Freemium</span></div></div>
+            <h3 class="tool-name">Grammarly</h3>
+            <p class="tool-desc">Corrector avanzado de gramática y estilo en inglés. Sugiere mejoras de claridad, tono y vocabulario en tiempo real. Esencial para textos académicos en inglés.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">Grammarly</span><a href="https://www.grammarly.com" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat3" data-name="languagetool corrección español gramática ortografía">
+            <div class="card-top"><div class="tool-logo">🌐</div><div class="tool-badges"><span class="badge badge-freemium">Freemium</span></div></div>
+            <h3 class="tool-name">LanguageTool</h3>
+            <p class="tool-desc">Corrector ortográfico y gramatical multilingüe con excelente soporte para español. Detecta errores de estilo y sugiere mejoras en la redacción académica en castellano.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">LanguageTool</span><a href="https://languagetool.org/es" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat3" data-name="quillbot parafraseo resumen escritura ia">
+            <div class="card-top"><div class="tool-logo">🔄</div><div class="tool-badges"><span class="badge badge-freemium">Freemium</span></div></div>
+            <h3 class="tool-name">QuillBot</h3>
+            <p class="tool-desc">Herramienta de parafraseo y resumen asistido por IA. Útil para reformular ideas con tus propias palabras y practicar la comprensión de textos académicos complejos.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">QuillBot</span><a href="https://quillbot.com" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat3" data-name="paperpal escritura académica ia revisión">
+            <div class="card-top"><div class="tool-logo">📄</div><div class="tool-badges"><span class="badge badge-freemium">Freemium</span></div></div>
+            <h3 class="tool-name">Paperpal</h3>
+            <p class="tool-desc">Asistente de escritura académica especializado para investigadores y estudiantes. Revisa el lenguaje técnico-científico y ofrece sugerencias contextualizadas para papers.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">Paperpal</span><a href="https://paperpal.com" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat3" data-name="jenni ai redacción escritura ia tesis artículo">
+            <div class="card-top"><div class="tool-logo">🖊️</div><div class="tool-badges"><span class="badge badge-freemium">Freemium</span></div></div>
+            <h3 class="tool-name">Jenni AI</h3>
+            <p class="tool-desc">Editor de escritura académica con IA integrada que ayuda a redactar tesis, ensayos e informes. Incluye autocompletado inteligente y herramientas de citación integradas.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">Jenni AI</span><a href="https://jenni.ai" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+        </div>
+      </article>
+
+      <!-- ======================================================
+           CAT 4: REFERENCIAS Y CITACIÓN
+      ====================================================== -->
+      <article class="category-group card-animate" id="cat4" aria-labelledby="cat4-title">
+        <div class="cat-header">
+          <div class="cat-icon-wrap cat-color-4" aria-hidden="true">📎</div>
+          <div class="cat-info">
+            <h2 class="cat-title" id="cat4-title">Referencias y Citación</h2>
+            <p class="cat-desc">Gestionar correctamente las fuentes bibliográficas es un pilar de la integridad académica. Estas herramientas facilitan la organización de referencias y la generación automática de citas en normas APA, IEEE, Vancouver y más.</p>
+          </div>
+          <span class="cat-count">4 herramientas</span>
+        </div>
+        <div class="tools-grid" role="list">
+
+          <article class="tool-card card-animate" data-category="cat4" data-name="zotero gestor bibliografía referencias citas">
+            <div class="card-top"><div class="tool-logo">📚</div><div class="tool-badges"><span class="badge badge-free">Gratuito</span></div></div>
+            <h3 class="tool-name">Zotero</h3>
+            <p class="tool-desc">Gestor de referencias bibliográficas de código abierto. Captura fuentes desde el navegador, organiza tu biblioteca y genera bibliografías en cualquier estilo de citación.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">Open Source</span><a href="https://www.zotero.org" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat4" data-name="mendeley gestor referencias pdf investigación">
+            <div class="card-top"><div class="tool-logo">📋</div><div class="tool-badges"><span class="badge badge-freemium">Freemium</span></div></div>
+            <h3 class="tool-name">Mendeley</h3>
+            <p class="tool-desc">Gestor de referencias y red social académica de Elsevier. Organiza artículos en PDF, anota documentos y colabora con grupos de investigación.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">Elsevier</span><a href="https://www.mendeley.com" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat4" data-name="mybib generador citas apa referencias gratuito">
+            <div class="card-top"><div class="tool-logo">🔖</div><div class="tool-badges"><span class="badge badge-free">Gratuito</span></div></div>
+            <h3 class="tool-name">MyBib</h3>
+            <p class="tool-desc">Generador gratuito de citas y bibliografías. Soporta más de 9.000 estilos de citación. Sin anuncios, completamente gratuito y de uso inmediato en el navegador.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">MyBib</span><a href="https://www.mybib.com" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat4" data-name="scribbr apa citas corrección referencia tesis">
+            <div class="card-top"><div class="tool-logo">🎯</div><div class="tool-badges"><span class="badge badge-freemium">Freemium</span></div></div>
+            <h3 class="tool-name">Scribbr</h3>
+            <p class="tool-desc">Plataforma de herramientas académicas con generador de citas APA, MLA e IEEE. Incluye detector de plagio y corrección de gramática para textos universitarios.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">Scribbr</span><a href="https://www.scribbr.es" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+        </div>
+      </article>
+
+      <!-- ======================================================
+           CAT 5: IA PARA EL APRENDIZAJE
+      ====================================================== -->
+      <article class="category-group card-animate" id="cat5" aria-labelledby="cat5-title">
+        <div class="cat-header">
+          <div class="cat-icon-wrap cat-color-5" aria-hidden="true">🤖</div>
+          <div class="cat-info">
+            <h2 class="cat-title" id="cat5-title">Inteligencia Artificial para el Aprendizaje</h2>
+            <p class="cat-desc">La IA transforma la manera de aprender. Utiliza estas herramientas como tutores inteligentes, pero recuerda siempre verificar la información, declarar su uso y mantener la autoría de tu pensamiento.</p>
+          </div>
+          <span class="cat-count">6 herramientas</span>
+        </div>
+        <div class="tools-grid" role="list">
+
+          <article class="tool-card card-animate" data-category="cat5" data-name="chatgpt ia chat openai gpt asistente">
+            <div class="card-top"><div class="tool-logo">🤖</div><div class="tool-badges"><span class="badge badge-freemium">Freemium</span></div></div>
+            <h3 class="tool-name">ChatGPT</h3>
+            <p class="tool-desc">El modelo conversacional más utilizado del mundo. Ideal como tutor virtual, para explicar conceptos difíciles, generar ejercicios de práctica y recibir retroalimentación inmediata.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">OpenAI</span><a href="https://chat.openai.com" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat5" data-name="gemini google ia multimodal análisis">
+            <div class="card-top"><div class="tool-logo">✨</div><div class="tool-badges"><span class="badge badge-freemium">Freemium</span></div></div>
+            <h3 class="tool-name">Gemini</h3>
+            <p class="tool-desc">IA multimodal de Google integrada con el ecosistema Workspace. Analiza imágenes, PDFs y texto, ideal para procesar materiales de estudio complejos con mayor profundidad.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">Google</span><a href="https://gemini.google.com" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat5" data-name="claude anthropic ia razonamiento análisis">
+            <div class="card-top"><div class="tool-logo">🟠</div><div class="tool-badges"><span class="badge badge-freemium">Freemium</span></div></div>
+            <h3 class="tool-name">Claude</h3>
+            <p class="tool-desc">Asistente de IA de Anthropic, diseñado con énfasis en razonamiento extenso y análisis profundo. Destaca en síntesis de documentos largos y en tareas de escritura académica.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">Anthropic</span><a href="https://claude.ai" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat5" data-name="perplexity ia búsqueda respuestas con fuentes">
+            <div class="card-top"><div class="tool-logo">🌀</div><div class="tool-badges"><span class="badge badge-freemium">Freemium</span></div></div>
+            <h3 class="tool-name">Perplexity AI</h3>
+            <p class="tool-desc">Motor de búsqueda con IA que cita sus fuentes en tiempo real. Excelente para investigación rápida con trazabilidad: sabes exactamente de dónde proviene cada dato.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">Perplexity</span><a href="https://www.perplexity.ai" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat5" data-name="notebooklm google notas audio podcast estudio">
+            <div class="card-top"><div class="tool-logo">📓</div><div class="tool-badges"><span class="badge badge-free">Gratuito</span></div></div>
+            <h3 class="tool-name">NotebookLM</h3>
+            <p class="tool-desc">Analiza únicamente los documentos que tú le proporcionas, minimizando alucinaciones. Ideal para crear asistentes de estudio personalizados a partir de tus propios materiales.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">Google</span><a href="https://notebooklm.google.com" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat5" data-name="scispace ia papers ciencia lectura análisis">
+            <div class="card-top"><div class="tool-logo">🔭</div><div class="tool-badges"><span class="badge badge-freemium">Freemium</span></div></div>
+            <h3 class="tool-name">SciSpace</h3>
+            <p class="tool-desc">Asistente de IA para leer y comprender papers científicos. Explica terminología compleja, resume secciones y responde preguntas sobre cualquier artículo académico.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">SciSpace</span><a href="https://typeset.io" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+        </div>
+      </article>
+
+      <!-- ======================================================
+           CAT 6: DISEÑO Y PRESENTACIONES
+      ====================================================== -->
+      <article class="category-group card-animate" id="cat6" aria-labelledby="cat6-title">
+        <div class="cat-header">
+          <div class="cat-icon-wrap cat-color-6" aria-hidden="true">🎨</div>
+          <div class="cat-info">
+            <h2 class="cat-title" id="cat6-title">Diseño y Presentaciones</h2>
+            <p class="cat-desc">Comunica con impacto visual. Estas plataformas permiten diseñar presentaciones profesionales, infografías y material didáctico, desarrollando competencias en comunicación visual y narrativa.</p>
+          </div>
+          <span class="cat-count">5 herramientas</span>
+        </div>
+        <div class="tools-grid" role="list">
+
+          <article class="tool-card card-animate" data-category="cat6" data-name="canva diseño infografía presentación gráfico">
+            <div class="card-top"><div class="tool-logo">🎨</div><div class="tool-badges"><span class="badge badge-freemium">Freemium</span></div></div>
+            <h3 class="tool-name">Canva</h3>
+            <p class="tool-desc">La plataforma de diseño más utilizada por estudiantes universitarios. Crea presentaciones, infografías, afiches y contenido visual de calidad profesional sin conocimientos de diseño.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">Canva</span><a href="https://www.canva.com" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat6" data-name="gamma ia presentación slides generación automática">
+            <div class="card-top"><div class="tool-logo">⚡</div><div class="tool-badges"><span class="badge badge-freemium">Freemium</span></div></div>
+            <h3 class="tool-name">Gamma</h3>
+            <p class="tool-desc">Genera presentaciones profesionales con IA en segundos. Describe tu tema y obtiene un deck completo, editable y visualmente atractivo. Ideal para defender proyectos académicos.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">Gamma</span><a href="https://gamma.app" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat6" data-name="genially interactivo animaciones presentación">
+            <div class="card-top"><div class="tool-logo">✨</div><div class="tool-badges"><span class="badge badge-freemium">Freemium</span></div></div>
+            <h3 class="tool-name">Genially</h3>
+            <p class="tool-desc">Crea presentaciones interactivas, infografías animadas y escape rooms educativos. Perfecto para trabajos donde quieres impresionar con experiencias visuales dinámicas.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">Genially</span><a href="https://genially.com" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat6" data-name="prezi presentación dinámica zoom narrativa">
+            <div class="card-top"><div class="tool-logo">🌀</div><div class="tool-badges"><span class="badge badge-freemium">Freemium</span></div></div>
+            <h3 class="tool-name">Prezi</h3>
+            <p class="tool-desc">Presentaciones con movimiento y zoom. Narrativa visual no lineal que captura la atención del auditorio y hace tus exposiciones académicas más memorables e impactantes.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">Prezi</span><a href="https://prezi.com" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat6" data-name="adobe express diseño imágenes gráficos adobe">
+            <div class="card-top"><div class="tool-logo">🅰️</div><div class="tool-badges"><span class="badge badge-freemium">Freemium</span></div></div>
+            <h3 class="tool-name">Adobe Express</h3>
+            <p class="tool-desc">Versión gratuita del ecosistema Adobe para diseño rápido. Crea flyers, publicaciones, stories y presentaciones con acceso a miles de templates y recursos premium.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">Adobe</span><a href="https://www.adobe.com/express/" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+        </div>
+      </article>
+
+      <!-- ======================================================
+           CAT 7: TRABAJO COLABORATIVO
+      ====================================================== -->
+      <article class="category-group card-animate" id="cat7" aria-labelledby="cat7-title">
+        <div class="cat-header">
+          <div class="cat-icon-wrap cat-color-7" aria-hidden="true">🤝</div>
+          <div class="cat-info">
+            <h2 class="cat-title" id="cat7-title">Trabajo Colaborativo</h2>
+            <p class="cat-desc">Las competencias de trabajo en equipo son esenciales en el mercado laboral. Estas plataformas desarrollan habilidades de comunicación digital, coordinación de proyectos y colaboración sincrónica y asincrónica.</p>
+          </div>
+          <span class="cat-count">5 herramientas</span>
+        </div>
+        <div class="tools-grid" role="list">
+
+          <article class="tool-card card-animate" data-category="cat7" data-name="google drive almacenamiento nube archivos compartir">
+            <div class="card-top"><div class="tool-logo">💾</div><div class="tool-badges"><span class="badge badge-freemium">Freemium</span></div></div>
+            <h3 class="tool-name">Google Drive</h3>
+            <p class="tool-desc">Almacenamiento en la nube con 15 GB gratuitos. Comparte archivos, colabora en documentos, hojas de cálculo y presentaciones con tu equipo en tiempo real.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">Google</span><a href="https://drive.google.com" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat7" data-name="google meet videoconferencia reunión virtual">
+            <div class="card-top"><div class="tool-logo">📹</div><div class="tool-badges"><span class="badge badge-free">Gratuito</span></div></div>
+            <h3 class="tool-name">Google Meet</h3>
+            <p class="tool-desc">Videollamadas grupales sin límite de tiempo para equipos académicos. Integrado con Google Calendar y Drive para coordinación fluida de reuniones y trabajo remoto.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">Google</span><a href="https://meet.google.com" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat7" data-name="microsoft teams chat reuniones empresa universidad">
+            <div class="card-top"><div class="tool-logo">🟦</div><div class="tool-badges"><span class="badge badge-freemium">Freemium</span></div></div>
+            <h3 class="tool-name">Microsoft Teams</h3>
+            <p class="tool-desc">Plataforma completa de comunicación y colaboración. Chats, videollamadas, grupos de clase, pizarras compartidas y acceso a Office 365 en un solo entorno integrado.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">Microsoft</span><a href="https://teams.microsoft.com" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat7" data-name="trello tablero kanban tareas proyecto gestión">
+            <div class="card-top"><div class="tool-logo">🗂️</div><div class="tool-badges"><span class="badge badge-freemium">Freemium</span></div></div>
+            <h3 class="tool-name">Trello</h3>
+            <p class="tool-desc">Gestión visual de proyectos con tableros Kanban. Organiza las tareas del equipo, asigna responsables y hace seguimiento del avance de trabajos grupales de forma intuitiva.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">Atlassian</span><a href="https://trello.com" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat7" data-name="notion wiki notas base conocimiento equipo">
+            <div class="card-top"><div class="tool-logo">📒</div><div class="tool-badges"><span class="badge badge-freemium">Freemium</span></div></div>
+            <h3 class="tool-name">Notion</h3>
+            <p class="tool-desc">Todo-en-uno para equipos: notas, bases de datos, wikis y gestión de proyectos. Crea el espacio de trabajo colaborativo de tu grupo con plantillas académicas listas para usar.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">Notion</span><a href="https://www.notion.so" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+        </div>
+      </article>
+
+      <!-- ======================================================
+           CAT 8: PROGRAMACIÓN Y TECNOLOGÍA
+      ====================================================== -->
+      <article class="category-group card-animate" id="cat8" aria-labelledby="cat8-title">
+        <div class="cat-header">
+          <div class="cat-icon-wrap cat-color-8" aria-hidden="true">💻</div>
+          <div class="cat-info">
+            <h2 class="cat-title" id="cat8-title">Programación y Tecnología</h2>
+            <p class="cat-desc">El pensamiento computacional y la programación son competencias transversales del siglo XXI. Estas herramientas permiten aprender a programar, colaborar en proyectos de código y explorar ciencia de datos desde el navegador.</p>
+          </div>
+          <span class="cat-count">5 herramientas</span>
+        </div>
+        <div class="tools-grid" role="list">
+
+          <article class="tool-card card-animate" data-category="cat8" data-name="github repositorio código versiones proyectos open source">
+            <div class="card-top"><div class="tool-logo">🐙</div><div class="tool-badges"><span class="badge badge-freemium">Freemium</span></div></div>
+            <h3 class="tool-name">GitHub</h3>
+            <p class="tool-desc">La plataforma más importante para gestión de código y proyectos de software. Control de versiones, portafolio profesional y colaboración open source. Gratuito para estudiantes.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">GitHub / Microsoft</span><a href="https://github.com" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat8" data-name="replit programar navegador ide online python">
+            <div class="card-top"><div class="tool-logo">🔁</div><div class="tool-badges"><span class="badge badge-freemium">Freemium</span></div></div>
+            <h3 class="tool-name">Replit</h3>
+            <p class="tool-desc">IDE en el navegador que soporta 50+ lenguajes de programación. Programa desde cualquier dispositivo sin instalar nada. Incluye IA asistente y modo colaborativo en tiempo real.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">Replit</span><a href="https://replit.com" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat8" data-name="google colab python machine learning datos notebooks">
+            <div class="card-top"><div class="tool-logo">📊</div><div class="tool-badges"><span class="badge badge-free">Gratuito</span></div></div>
+            <h3 class="tool-name">Google Colab</h3>
+            <p class="tool-desc">Notebooks de Python en la nube con GPU gratuita. El estándar para ciencia de datos, machine learning e inteligencia artificial académica. No requiere instalación.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">Google</span><a href="https://colab.research.google.com" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat8" data-name="visual studio code editor código programación vscode">
+            <div class="card-top"><div class="tool-logo">🟦</div><div class="tool-badges"><span class="badge badge-free">Gratuito</span></div></div>
+            <h3 class="tool-name">VS Code</h3>
+            <p class="tool-desc">El editor de código más popular del mundo. Gratuito, extensible y con soporte para todos los lenguajes. Incluye extensiones de IA (GitHub Copilot) y modo web en el navegador.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">Microsoft</span><a href="https://code.visualstudio.com" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat8" data-name="kaggle datos competencias machine learning datasets">
+            <div class="card-top"><div class="tool-logo">🏅</div><div class="tool-badges"><span class="badge badge-free">Gratuito</span></div></div>
+            <h3 class="tool-name">Kaggle</h3>
+            <p class="tool-desc">Plataforma de ciencia de datos con datasets reales, competencias y notebooks gratuitos con GPU. Ideal para aprender machine learning con proyectos prácticos y construir portafolio.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">Google</span><a href="https://www.kaggle.com" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+        </div>
+      </article>
+
+      <!-- ======================================================
+           CAT 9: PRODUCTIVIDAD Y ORGANIZACIÓN
+      ====================================================== -->
+      <article class="category-group card-animate" id="cat9" aria-labelledby="cat9-title">
+        <div class="cat-header">
+          <div class="cat-icon-wrap cat-color-9" aria-hidden="true">📅</div>
+          <div class="cat-info">
+            <h2 class="cat-title" id="cat9-title">Productividad y Organización</h2>
+            <p class="cat-desc">La autorregulación del aprendizaje comienza por la organización. Estas herramientas desarrollan hábitos de planificación, gestión del tiempo y pensamiento estructurado que son claves para el éxito académico.</p>
+          </div>
+          <span class="cat-count">5 herramientas</span>
+        </div>
+        <div class="tools-grid" role="list">
+
+          <article class="tool-card card-animate" data-category="cat9" data-name="notion organización notas wiki productividad base datos">
+            <div class="card-top"><div class="tool-logo">📒</div><div class="tool-badges"><span class="badge badge-freemium">Freemium</span></div></div>
+            <h3 class="tool-name">Notion</h3>
+            <p class="tool-desc">Espacio de trabajo todo-en-uno para organizar tu vida académica. Crea planificadores de semestre, tracker de tareas, notas de clase y sistema de gestión del conocimiento personal.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">Notion</span><a href="https://www.notion.so" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat9" data-name="todoist tareas pendientes lista gestión tiempo">
+            <div class="card-top"><div class="tool-logo">✅</div><div class="tool-badges"><span class="badge badge-freemium">Freemium</span></div></div>
+            <h3 class="tool-name">Todoist</h3>
+            <p class="tool-desc">Gestor de tareas elegante y multiplataforma. Organiza tus pendientes académicos por proyectos, fechas y prioridades. Con IA que sugiere planificación y fechas de entrega.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">Todoist</span><a href="https://todoist.com" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat9" data-name="google calendar calendario agenda horario clases">
+            <div class="card-top"><div class="tool-logo">📆</div><div class="tool-badges"><span class="badge badge-free">Gratuito</span></div></div>
+            <h3 class="tool-name">Google Calendar</h3>
+            <p class="tool-desc">Calendario inteligente para organizar tus horarios de clases, fechas de entrega y actividades académicas. Integrado con Meet y Drive para un ecosistema de productividad completo.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">Google</span><a href="https://calendar.google.com" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat9" data-name="obsidian notas markdown segunda mente conocimiento">
+            <div class="card-top"><div class="tool-logo">💎</div><div class="tool-badges"><span class="badge badge-freemium">Freemium</span></div></div>
+            <h3 class="tool-name">Obsidian</h3>
+            <p class="tool-desc">Sistema de notas en Markdown que construye una "segunda mente". Conecta ideas entre temas y materias con mapas visuales. Ideal para investigadores y estudiantes avanzados.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">Obsidian</span><a href="https://obsidian.md" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat9" data-name="onenote microsoft notas apuntes organización digital">
+            <div class="card-top"><div class="tool-logo">📔</div><div class="tool-badges"><span class="badge badge-free">Gratuito</span></div></div>
+            <h3 class="tool-name">OneNote</h3>
+            <p class="tool-desc">Libreta digital de Microsoft para tomar apuntes de clase con texto, imágenes, audio y dibujo. Sincronización entre dispositivos y organización por cuadernos y secciones.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">Microsoft</span><a href="https://www.microsoft.com/onenote" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+        </div>
+      </article>
+
+      <!-- ======================================================
+           CAT 10: CREACIÓN DE CONTENIDOS
+      ====================================================== -->
+      <article class="category-group card-animate" id="cat10" aria-labelledby="cat10-title">
+        <div class="cat-header">
+          <div class="cat-icon-wrap cat-color-10" aria-hidden="true">🎬</div>
+          <div class="cat-info">
+            <h2 class="cat-title" id="cat10-title">Creación de Contenidos Multimedia</h2>
+            <p class="cat-desc">La producción multimedia es una competencia profesional clave. Estas herramientas permiten crear videos, podcasts y transmisiones en vivo para proyectos académicos, portafolios digitales y comunicación educativa.</p>
+          </div>
+          <span class="cat-count">5 herramientas</span>
+        </div>
+        <div class="tools-grid" role="list">
+
+          <article class="tool-card card-animate" data-category="cat10" data-name="capcut video edición móvil efectos tendencias">
+            <div class="card-top"><div class="tool-logo">🎬</div><div class="tool-badges"><span class="badge badge-freemium">Freemium</span></div></div>
+            <h3 class="tool-name">CapCut</h3>
+            <p class="tool-desc">Editor de video intuitivo con IA para móvil y escritorio. Efectos, subtítulos automáticos, eliminación de fondo y plantillas listas. Ideal para videos educativos y presentaciones dinámicas.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">ByteDance</span><a href="https://www.capcut.com" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat10" data-name="clipchamp editor video windows microsoft gratis">
+            <div class="card-top"><div class="tool-logo">🎞️</div><div class="tool-badges"><span class="badge badge-freemium">Freemium</span></div></div>
+            <h3 class="tool-name">Clipchamp</h3>
+            <p class="tool-desc">Editor de video gratuito integrado en Windows y Microsoft 365. Perfecto para crear videos académicos, tutoriales y resúmenes de proyectos con herramientas de edición básica y avanzada.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">Microsoft</span><a href="https://clipchamp.com" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat10" data-name="audacity audio edición grabación podcast">
+            <div class="card-top"><div class="tool-logo">🎙️</div><div class="tool-badges"><span class="badge badge-free">Gratuito</span></div></div>
+            <h3 class="tool-name">Audacity</h3>
+            <p class="tool-desc">Editor de audio profesional gratuito y de código abierto. Graba, edita y produce podcasts académicos, entrevistas y material sonoro con herramientas de nivel profesional.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">Open Source</span><a href="https://www.audacityteam.org" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat10" data-name="obs studio grabación streaming transmisión video">
+            <div class="card-top"><div class="tool-logo">📡</div><div class="tool-badges"><span class="badge badge-free">Gratuito</span></div></div>
+            <h3 class="tool-name">OBS Studio</h3>
+            <p class="tool-desc">Software profesional para grabación de pantalla y streaming en vivo. Graba presentaciones, tutoriales y clases con calidad broadcast. Estándar en producción de contenido educativo digital.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">Open Source</span><a href="https://obsproject.com" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+          <article class="tool-card card-animate" data-category="cat10" data-name="loom grabación pantalla video mensaje asincrónico">
+            <div class="card-top"><div class="tool-logo">🔴</div><div class="tool-badges"><span class="badge badge-freemium">Freemium</span></div></div>
+            <h3 class="tool-name">Loom</h3>
+            <p class="tool-desc">Graba y comparte videos de pantalla con un clic. Ideal para presentaciones asincrónicas, retroalimentación en equipo y documentación de proyectos académicos con tu cámara incluida.</p>
+            <div class="tool-footer"><span class="tool-cat-tag">Loom</span><a href="https://www.loom.com" target="_blank" rel="noopener" class="btn-tool">Abrir <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+
+        </div>
+      </article>
+
+    </div><!-- /container -->
+  </section>
+
+  <!-- ============================================================
+       DECÁLOGO DE INTEGRIDAD
+  ============================================================ -->
+  <section class="decalogo-section" id="decalogo" aria-labelledby="decalogo-heading">
+    <div class="container">
+      <div class="decalogo-header">
+        <div class="section-eyebrow">
+          <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+          Integridad Académica
+        </div>
+        <div class="decalogo-title-wrap">
+          <div class="decalogo-icon" aria-hidden="true">
+            <i class="fa-solid fa-scale-balanced"></i>
+          </div>
+          <h2 class="t-h2" id="decalogo-heading">Decálogo de Integridad Estudiantil<br>y Uso Ético de la Inteligencia Artificial</h2>
+        </div>
+        <p class="t-body" style="color:var(--text-secondary);max-width:660px;margin:0 auto;">
+          La Universidad de Los Andes promueve una cultura de responsabilidad digital. Estos diez principios guían el uso honesto, ético y reflexivo de las herramientas de IA en tu vida académica.
+        </p>
+      </div>
+
+      <div class="decalogo-grid" role="list">
+
+        <article class="principio-card" role="listitem" aria-label="Principio 1: Aprende antes de automatizar">
+          <div class="principio-num" aria-hidden="true">01</div>
+          <div class="principio-content">
+            <h3 class="principio-title">🧠 Aprende antes de automatizar</h3>
+            <p class="principio-desc">Comprende los conceptos fundamentales con profundidad antes de usar IA para generar respuestas. La automatización sin comprensión no construye competencias reales.</p>
+          </div>
+        </article>
+
+        <article class="principio-card" role="listitem" aria-label="Principio 2: Entrega trabajos auténticos">
+          <div class="principio-num" aria-hidden="true">02</div>
+          <div class="principio-content">
+            <h3 class="principio-title">✍️ Entrega trabajos auténticos</h3>
+            <p class="principio-desc">Tus trabajos deben reflejar tu propio pensamiento, análisis y creatividad. La autenticidad académica es la base de tu desarrollo profesional y personal.</p>
+          </div>
+        </article>
+
+        <article class="principio-card" role="listitem" aria-label="Principio 3: Verifica la información generada por IA">
+          <div class="principio-num" aria-hidden="true">03</div>
+          <div class="principio-content">
+            <h3 class="principio-title">🔍 Verifica la información generada por IA</h3>
+            <p class="principio-desc">La IA puede generar información incorrecta o desactualizada. Contrasta siempre con fuentes académicas verificadas antes de incluirla en tus trabajos universitarios.</p>
+          </div>
+        </article>
+
+        <article class="principio-card" role="listitem" aria-label="Principio 4: Cita las fuentes utilizadas">
+          <div class="principio-num" aria-hidden="true">04</div>
+          <div class="principio-content">
+            <h3 class="principio-title">📎 Cita las fuentes utilizadas</h3>
+            <p class="principio-desc">Referencia correctamente toda información, imagen o idea que no sea de tu autoría. La citación adecuada reconoce el trabajo intelectual de otros y fortalece tu credibilidad académica.</p>
+          </div>
+        </article>
+
+        <article class="principio-card" role="listitem" aria-label="Principio 5: Declara el uso significativo de IA">
+          <div class="principio-num" aria-hidden="true">05</div>
+          <div class="principio-content">
+            <h3 class="principio-title">🤖 Declara el uso significativo de IA</h3>
+            <p class="principio-desc">Cuando la IA haya tenido un rol relevante en la elaboración de tu trabajo, decláralo con transparencia. La honestidad sobre el proceso es parte de la integridad académica.</p>
+          </div>
+        </article>
+
+        <article class="principio-card" role="listitem" aria-label="Principio 6: Respeta las condiciones de las evaluaciones">
+          <div class="principio-num" aria-hidden="true">06</div>
+          <div class="principio-content">
+            <h3 class="principio-title">📋 Respeta las condiciones de las evaluaciones</h3>
+            <p class="principio-desc">Conoce y respeta las reglas de cada evaluación. Cuando el docente indique que no se permite el uso de IA, acata esa indicación con responsabilidad y compromiso.</p>
+          </div>
+        </article>
+
+        <article class="principio-card" role="listitem" aria-label="Principio 7: Protege los datos personales e institucionales">
+          <div class="principio-num" aria-hidden="true">07</div>
+          <div class="principio-content">
+            <h3 class="principio-title">🔒 Protege los datos personales e institucionales</h3>
+            <p class="principio-desc">No compartas información personal, confidencial o institucional con herramientas de IA públicas. Eres responsable de proteger tu privacidad y la de la comunidad universitaria.</p>
+          </div>
+        </article>
+
+        <article class="principio-card" role="listitem" aria-label="Principio 8: Usa la IA para mejorar, no para reemplazar el aprendizaje">
+          <div class="principio-num" aria-hidden="true">08</div>
+          <div class="principio-content">
+            <h3 class="principio-title">📈 Usa la IA para mejorar, no para reemplazar</h3>
+            <p class="principio-desc">Utiliza la IA como herramienta de amplificación de tu aprendizaje: para explorar, practicar y profundizar. Que potencie tu pensamiento, no que lo sustituya.</p>
+          </div>
+        </article>
+
+        <article class="principio-card" role="listitem" aria-label="Principio 9: Respeta la propiedad intelectual">
+          <div class="principio-num" aria-hidden="true">09</div>
+          <div class="principio-content">
+            <h3 class="principio-title">©️ Respeta la propiedad intelectual</h3>
+            <p class="principio-desc">El conocimiento tiene autores. Valora y respeta los derechos de quienes crean: textos, imágenes, código y datos. La ciudadanía digital incluye respetar la creación ajena.</p>
+          </div>
+        </article>
+
+        <article class="principio-card" role="listitem" aria-label="Principio 10: Actúa con honestidad académica">
+          <div class="principio-num" aria-hidden="true">10</div>
+          <div class="principio-content">
+            <h3 class="principio-title">⭐ Actúa con honestidad académica</h3>
+            <p class="principio-desc">La honestidad es el fundamento de toda formación universitaria. Tus logros tienen valor real cuando son el producto de tu esfuerzo genuino, tu dedicación y tu crecimiento intelectual.</p>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Final Message -->
+      <div class="decalogo-message" role="complementary" aria-label="Mensaje institucional sobre IA">
+        <div class="decalogo-message-content">
+          <div class="decalogo-message-icon" aria-hidden="true">🌟</div>
+          <h3>La Inteligencia Artificial como aliada, no como sustituto</h3>
+          <p>
+            La Universidad de Los Andes te invita a ser un <span class="decalogo-message-teal">ciudadano digital responsable</span>. 
+            La Inteligencia Artificial es una herramienta poderosa que, usada con criterio, ética y pensamiento crítico, 
+            puede transformar tu manera de aprender y crear. Úsala con <span class="decalogo-message-teal">transparencia</span>, 
+            <span class="decalogo-message-teal">responsabilidad</span> y siempre en función de tu propio 
+            <span class="decalogo-message-teal">crecimiento intelectual y profesional</span>. 
+            Tu formación es tuya: la IA te acompaña, pero la excelencia la construyes tú.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================================================
+     FOOTER
+============================================================ -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo-row">
+          <div class="footer-logo-icon">
+            <img src="data:image/png;base64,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" alt="Logo Universidad de Los Andes" />
+          </div>
+          <div>
+            <div class="footer-brand-name">Mochila Digital Unandes</div>
+            <div style="font-size:.72rem;color:rgba(255,255,255,.4);letter-spacing:.04em;">Universidad de Los Andes · Bolivia · 2026</div>
+          </div>
+        </div>
+        <p class="footer-brand-desc">
+          Recurso institucional de herramientas digitales para apoyar el aprendizaje autónomo, la investigación y el desarrollo profesional de la comunidad estudiantil Unandes.
+        </p>
+        <div style="margin-top:1rem;">
+          <a href="https://campusvirtuallpz.udelosandes.com/" target="_blank" rel="noopener"
+             style="display:inline-flex;align-items:center;gap:.5rem;color:var(--color-teal);font-size:.82rem;font-weight:600;text-decoration:none;">
+            <i class="fa-solid fa-external-link" aria-hidden="true"></i>
+            campusvirtuallpz.udelosandes.com
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Categorías</h4>
+        <ul class="footer-links">
+          <li><a href="#cat1">📖 Estudio y Aprendizaje</a></li>
+          <li><a href="#cat2">🔬 Investigación Académica</a></li>
+          <li><a href="#cat3">✍️ Redacción Académica</a></li>
+          <li><a href="#cat4">📎 Referencias y Citación</a></li>
+          <li><a href="#cat5">🤖 IA para el Aprendizaje</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Más Recursos</h4>
+        <ul class="footer-links">
+          <li><a href="#cat6">🎨 Diseño y Presentaciones</a></li>
+          <li><a href="#cat7">🤝 Trabajo Colaborativo</a></li>
+          <li><a href="#cat8">💻 Programación</a></li>
+          <li><a href="#cat9">📅 Productividad</a></li>
+          <li><a href="#cat10">🎬 Creación de Contenidos</a></li>
+          <li><a href="#decalogo">⭐ Decálogo de Integridad</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-tagline">
+      <p>Vive la <span>experiencia</span> de aprender haciendo.</p>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 <span class="footer-teal">Universidad de Los Andes – Bolivia</span>. Todos los derechos reservados.</p>
+      <p style="font-size:.75rem;color:rgba(255,255,255,.35);">
+        Las herramientas enlazadas pertenecen a sus respectivos propietarios. La Mochila Digital no almacena datos personales de los estudiantes.
+      </p>
+      <div class="footer-website">
+        <a href="https://www.udelosandes.edu.bo" target="_blank" rel="noopener">
+          <i class="fa-solid fa-globe" aria-hidden="true"></i>
+          www.udelosandes.edu.bo
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to top -->
+<button class="back-top" id="backTop" aria-label="Volver al inicio de la página" title="Volver arriba">
+  <i class="fa-solid fa-chevron-up" aria-hidden="true"></i>
+</button>
+
+<!-- ============================================================
+     JAVASCRIPT
+============================================================ -->
+<script>
+  // ============================================================
+  // THEME TOGGLE
+  // ============================================================
+  const themeToggle = document.getElementById('themeToggle');
+  const html = document.documentElement;
+  const themeIcon = themeToggle.querySelector('i');
+
+  function setTheme(dark) {
+    html.setAttribute('data-theme', dark ? 'dark' : 'light');
+    themeIcon.className = dark ? 'fa-solid fa-sun' : 'fa-solid fa-moon';
+    themeToggle.setAttribute('title', dark ? 'Modo claro' : 'Modo oscuro');
+    localStorage.setItem('unandes-theme', dark ? 'dark' : 'light');
+  }
+
+  // Init theme from storage or system preference
+  const savedTheme = localStorage.getItem('unandes-theme');
+  if (savedTheme) {
+    setTheme(savedTheme === 'dark');
+  } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+    setTheme(true);
+  }
+
+  themeToggle.addEventListener('click', () => {
+    setTheme(html.getAttribute('data-theme') !== 'dark');
+  });
+
+  // ============================================================
+  // SEARCH
+  // ============================================================
+  const searchInput = document.getElementById('toolSearch');
+  const searchClear = document.getElementById('searchClear');
+  const noResults   = document.getElementById('noResults');
+  const allCards    = document.querySelectorAll('.tool-card');
+  const allGroups   = document.querySelectorAll('.category-group');
+
+  function performSearch(query) {
+    const q = query.trim().toLowerCase();
+    searchClear.classList.toggle('visible', q.length > 0);
+
+    // Reset filter buttons when searching
+    if (q) {
+      filterBtns.forEach(b => {
+        b.classList.remove('active');
+        b.setAttribute('aria-pressed', 'false');
+      });
+      document.querySelector('[data-category="all"]').classList.add('active');
+      document.querySelector('[data-category="all"]').setAttribute('aria-pressed', 'true');
+    }
+
+    let visibleCount = 0;
+    allCards.forEach(card => {
+      const name = (card.dataset.name || '').toLowerCase();
+      const matches = !q || name.includes(q);
+      card.classList.toggle('hidden', !matches);
+      if (matches) visibleCount++;
+    });
+
+    // Show/hide category headers based on visible cards
+    allGroups.forEach(group => {
+      if (!q) {
+        group.classList.remove('hidden');
+        return;
+      }
+      const visibleInGroup = group.querySelectorAll('.tool-card:not(.hidden)').length;
+      group.classList.toggle('hidden', visibleInGroup === 0);
+    });
+
+    noResults.classList.toggle('visible', visibleCount === 0 && q.length > 0);
+  }
+
+  searchInput.addEventListener('input', e => performSearch(e.target.value));
+
+  searchClear.addEventListener('click', () => {
+    searchInput.value = '';
+    performSearch('');
+    searchInput.focus();
+  });
+
+  // ============================================================
+  // CATEGORY FILTERS
+  // ============================================================
+  const filterBtns = document.querySelectorAll('.filter-btn');
+
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      // Update active state
+      filterBtns.forEach(b => {
+        b.classList.remove('active');
+        b.setAttribute('aria-pressed', 'false');
+      });
+      btn.classList.add('active');
+      btn.setAttribute('aria-pressed', 'true');
+
+      const cat = btn.dataset.category;
+
+      // Clear search
+      searchInput.value = '';
+      performSearch('');
+
+      if (cat === 'all') {
+        allGroups.forEach(g => g.classList.remove('hidden'));
+        allCards.forEach(c => c.classList.remove('hidden'));
+        return;
+      }
+
+      // Show only selected category
+      allGroups.forEach(g => {
+        const matches = g.id === cat;
+        g.classList.toggle('hidden', !matches);
+      });
+
+      // Scroll to section
+      const target = document.getElementById(cat);
+      if (target) {
+        setTimeout(() => {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }, 100);
+      }
+    });
+  });
+
+  // ============================================================
+  // BACK TO TOP
+  // ============================================================
+  const backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', () => {
+    backTop.classList.toggle('visible', window.scrollY > 500);
+  }, { passive: true });
+
+  backTop.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  // ============================================================
+  // MOBILE NAVIGATION
+  // ============================================================
+  const mobileMenuBtn   = document.getElementById('mobileMenuBtn');
+  const mobileNav       = document.getElementById('mobileNav');
+  const mobileNavClose  = document.getElementById('mobileNavClose');
+  const mobileNavOverlay = document.getElementById('mobileNavOverlay');
+  const mobileNavItems  = document.getElementById('mobileNavItems');
+
+  // Populate mobile nav from category data
+  const categories = [
+    { id: 'all',   label: 'Todas las categorías', icon: '🗂️' },
+    { id: 'cat1',  label: 'Estudio y Aprendizaje', icon: '📖' },
+    { id: 'cat2',  label: 'Investigación Académica', icon: '🔬' },
+    { id: 'cat3',  label: 'Redacción Académica', icon: '✍️' },
+    { id: 'cat4',  label: 'Referencias y Citación', icon: '📎' },
+    { id: 'cat5',  label: 'IA para el Aprendizaje', icon: '🤖' },
+    { id: 'cat6',  label: 'Diseño y Presentaciones', icon: '🎨' },
+    { id: 'cat7',  label: 'Trabajo Colaborativo', icon: '🤝' },
+    { id: 'cat8',  label: 'Programación y Tecnología', icon: '💻' },
+    { id: 'cat9',  label: 'Productividad y Organización', icon: '📅' },
+    { id: 'cat10', label: 'Creación de Contenidos', icon: '🎬' },
+    { id: 'decalogo', label: 'Decálogo de Integridad', icon: '⭐' },
+  ];
+
+  categories.forEach(cat => {
+    const li = document.createElement('li');
+    const a  = document.createElement('a');
+    a.href  = cat.id === 'all' ? '#' : `#${cat.id}`;
+    a.innerHTML = `<span>${cat.icon}</span> ${cat.label}`;
+    a.addEventListener('click', () => closeMobileNav());
+    li.appendChild(a);
+    mobileNavItems.appendChild(li);
+  });
+
+  function openMobileNav() {
+    mobileNav.classList.add('open');
+    mobileMenuBtn.setAttribute('aria-expanded', 'true');
+    document.body.style.overflow = 'hidden';
+    mobileNavClose.focus();
+  }
+
+  function closeMobileNav() {
+    mobileNav.classList.remove('open');
+    mobileMenuBtn.setAttribute('aria-expanded', 'false');
+    document.body.style.overflow = '';
+    mobileMenuBtn.focus();
+  }
+
+  mobileMenuBtn.addEventListener('click', openMobileNav);
+  mobileNavClose.addEventListener('click', closeMobileNav);
+  mobileNavOverlay.addEventListener('click', closeMobileNav);
+
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && mobileNav.classList.contains('open')) closeMobileNav();
+  });
+
+  // ============================================================
+  // TOTAL TOOLS COUNT
+  // ============================================================
+  const totalCount = allCards.length;
+  document.getElementById('totalTools').textContent = totalCount;
+
+  // ============================================================
+  // INTERSECTION OBSERVER for card animations
+  // ============================================================
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.animationPlayState = 'running';
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.principio-card').forEach(card => {
+      card.style.animationPlayState = 'paused';
+      observer.observe(card);
+    });
+  }
+</script>
+
+</body>
+</html>
